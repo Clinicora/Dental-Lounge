@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#c0912f" />
+    <meta name="format-detection" content="telephone=yes" />
+    <title>دينتال لاونج | تجميل الأسنان وعلاجها</title>
+    <meta
+      name="description"
+      content="دينتال لاونج تقدّم رعاية أسنان استثنائية في مكان هادئ وحديث في اللوران، الإسكندرية."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("dental-lounge-lang");
+          if (stored !== "ar" && stored !== "en") {
+            var query = new URLSearchParams(location.search).get("lang");
+            stored = query === "en" || query === "ar" ? query : "ar";
+          }
+          document.documentElement.lang = stored;
+          document.documentElement.dir = stored === "ar" ? "rtl" : "ltr";
+        } catch (error) {
+          document.documentElement.lang = "ar";
+          document.documentElement.dir = "rtl";
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

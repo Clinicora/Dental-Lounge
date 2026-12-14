@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Language-aware entry points
+# /?lang=ar (Arabic, default) and /?lang=en (English)
